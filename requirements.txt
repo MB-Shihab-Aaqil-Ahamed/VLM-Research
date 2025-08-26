@@ -1,0 +1,11 @@
+torch>=2.0.0
+transformers==4.51.1
+unsloth
+pillow
+numpy
+pandas
+sentence-transformers>=2.2.2
+pycocoevalcap
+wandb
+nltk
+openpyxl
